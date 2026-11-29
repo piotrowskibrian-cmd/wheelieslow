@@ -1,14 +1,14 @@
 {
   "year": 2026,
-  "miles_ridden": 1335,
-  "rides": 68,
+  "miles_ridden": 1357,
+  "rides": 69,
   "gym_days": 116,
   "ski_days": 1,
   "climbing_days": 61,
   "other_sessions": 13,
   "latest": {
-    "label": "Indoor ride",
-    "date": "2026-11-27"
+    "label": "Gravel ride",
+    "date": "2026-11-28"
   },
-  "updated": "2026-11-27"
+  "updated": "2026-11-29"
 }
