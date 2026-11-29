@@ -2,13 +2,13 @@
   "year": 2026,
   "miles_ridden": 1357,
   "rides": 69,
-  "gym_days": 116,
+  "gym_days": 117,
   "ski_days": 1,
-  "climbing_days": 61,
+  "climbing_days": 62,
   "other_sessions": 13,
   "latest": {
-    "label": "Gravel ride",
-    "date": "2026-11-28"
+    "label": "Climbing session",
+    "date": "2026-11-29"
   },
   "updated": "2026-11-29"
 }
