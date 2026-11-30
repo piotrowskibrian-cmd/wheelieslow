@@ -19,6 +19,9 @@ strava: "https://www.strava.com/athletes/736237"
 # Shown as "Contact me" in the footer and at the bottom of the About page.
 contact_email: "contact@wheelieslow.com"
 
+# Google Tag Manager container (loads Google Analytics). Leave empty to turn it off.
+google_tag_manager: "GTM-PP8Q6TWH"
+
 # Photos. Upload an image to assets/img/ and put its path here, e.g.
 # "/assets/img/home.jpg". It replaces the big WS wheel on that page.
 # Leave empty to keep the wheel.
