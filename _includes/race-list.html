@@ -15,7 +15,17 @@ Race list from _data/season.yml. Pass limit to show only upcoming N.
       <div class="race-body">
         <h3 class="race-name">{{ race.name }}</h3>
         <p class="race-meta">{{ race.location }} <span aria-hidden="true">·</span> {{ race.distance }}</p>
-        {% if race.report != "" and race.report %}<a class="race-report" href="{{ race.report | relative_url }}">Read the race report</a>{% endif %}
+        {%- assign has_links = false -%}
+        {%- if race.report and race.report != "" -%}{%- assign has_links = true -%}{%- endif -%}
+        {%- if race.strava and race.strava != "" -%}{%- assign has_links = true -%}{%- endif -%}
+        {%- if race.video and race.video != "" -%}{%- assign has_links = true -%}{%- endif -%}
+        {% if has_links %}
+        <p class="race-links">
+          {% if race.report and race.report != "" %}<a href="{{ race.report | relative_url }}">Race report</a>{% endif %}
+          {% if race.strava and race.strava != "" %}<a href="{{ race.strava }}">Ride on Strava</a>{% endif %}
+          {% if race.video and race.video != "" %}<a href="{{ race.video }}">Watch the video</a>{% endif %}
+        </p>
+        {% endif %}
       </div>
       <div class="race-side">
         <span class="status status-{{ race.status }}">
