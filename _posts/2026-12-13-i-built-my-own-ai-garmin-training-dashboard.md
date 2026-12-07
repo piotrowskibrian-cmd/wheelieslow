@@ -25,7 +25,8 @@ I'm not a programmer. I used Claude Code, an AI tool that runs on my laptop, and
 - **The build.** My riding hours each week compared with a target ramp toward UNBOUND, building gradually through the spring with every fourth week easier.
 - **Recovery.** Resting heart rate, HRV and sleep, compared with my own normal rather than someone else's.
 - **The gym.** Strength and climbing, since for me those matter as much as the riding.
-- **Personal bests and ski days.** Because why not.
+- **Ski days.** I really love skiing, so I wanted those days called out on their own instead of lumped in with everything else.
+- **Personal bests.** Because why not.
 
 ## What it's already told me
 
