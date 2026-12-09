@@ -2,13 +2,13 @@
   "year": 2026,
   "miles_ridden": 1415,
   "rides": 72,
-  "gym_days": 121,
+  "gym_days": 122,
   "ski_days": 1,
   "climbing_days": 64,
   "other_sessions": 13,
   "latest": {
-    "label": "Strength session",
-    "date": "2026-12-07"
+    "label": "Pilates",
+    "date": "2026-12-09"
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-09"
 }
