@@ -25,7 +25,7 @@ I'm not a programmer. I used Claude Code and described what I wanted in plain En
 - **The build.** My riding hours each week compared with a target ramp toward UNBOUND, building gradually through the spring with every fourth week easier.
 - **Recovery.** Resting heart rate, HRV and sleep, compared with my own normal rather than someone else's.
 - **The gym.** Strength and climbing, since for me those matter as much as the riding.
-- **Ski days.** I really love skiing, so I wanted those days called out on their own instead of lumped in with everything else.
+- **Ski days.** I really love skiing, so I wanted those days called out and I wanted to see my vert.
 - **Personal bests.** Because why not.
 
 ## What it's already told me
@@ -46,23 +46,10 @@ I also keep a pinned chat with Claude just for training. That's where I talk thr
 
 The most eye-opening part was asking it to tell me what kind of rider I am. I've always struggled with that. I never thought of myself as a climber or a sprinter. So I had it dig through years of my Garmin data.
 
-The answer surprised me. My power barely changes with the terrain. I put out about the same number on hard climbing rides as on flat ones. And on my longest rides, including a 7¾-hour, 135-mile day in 2022, I held almost the same power for the whole ride as I did in my best 20 minutes of it. Most riders fade a lot more than that.
+The answer surprised me. My power barely changes with the terrain. I put out about the same number on hard climbing rides as on flat ones. And on my longest rides, including a 7+ hour day and a 135-mile day in 2022, I averaged almost the same power for the whole ride as my best 20-minute stretch of that same ride. In other words, I didn't surge and then fade. I just held steady all day.
 
 That's a diesel: someone who picks a number and holds it all day. It explains a lot about my years racing cyclocross, which rewards repeated hard surges more than steady power. It's also exactly what long gravel and mountain bike races like UNBOUND and Leadville reward.
 
 ## What it isn't
 
 It's not a coach, and it's definitely not a doctor. It's a second set of eyes on the numbers. It can spot a pattern I'd miss, but it doesn't know how my knee feels or how my week at work went. I still make the call. I've read a lot about training and worked with two different coaches over about five years, so I'm not starting from scratch. The difference is that now I'm making it with better information.
-
-## Should you try it?
-
-If you're on Garmin and don't mind a little tinkering, it's worth a look. A couple of tips if you do:
-
-- **Keep your Garmin key private.** Treat it like a password. Don't paste it into chats, screenshots or anything you share.
-- **Start with one question.** Mine was "am I recovering?" Build around that before adding everything else.
-
-The best part is that it's mine. It tracks the things I care about, in the way I think about them, and it'll grow with me as the season gets closer.
-
-If you've built something similar, or you're curious how it works, [email me](mailto:{{ site.contact_email }}).
-
-*I'm not a doctor or a coach. This is just what's working for me.*
