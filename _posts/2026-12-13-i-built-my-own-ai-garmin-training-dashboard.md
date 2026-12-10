@@ -17,7 +17,7 @@ So I built my own dashboard.
 
 This fall, Garmin started letting individual athletes create a personal key to download their own data. That opened the door.
 
-I'm not a programmer. I used Claude Code, an AI tool that runs on my laptop, and described what I wanted in plain English. It wrote a small program that pulls my Garmin history and turns it into a single page I can open anytime. Everything runs on my own computer, and my data stays there.
+I'm not a programmer. I used Claude Code and described what I wanted in plain English. It wrote a small program that pulls my Garmin history and turns it into a single page I can open anytime. Everything runs on my own computer, and my data stays there.
 
 ## What's on it
 
