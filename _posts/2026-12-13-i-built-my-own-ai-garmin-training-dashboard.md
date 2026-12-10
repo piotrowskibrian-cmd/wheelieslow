@@ -42,7 +42,7 @@ Second, it called me out on my ramp. Five of the last eight weeks jumped more th
 
 The biggest difference is how easy it is to compare. Everything sits on one page, so I can line up this week against the last four, this fall against last fall, or one season against another without clicking through a dozen screens.
 
-I also keep a pinned chat with Claude just for training. That's where I talk through my training load, look back at past weeks and months, and plan what comes next. Because it has my history, it's like talking to someone who's been watching every ride.
+I also keep a pinned chat with Claude just for training. That's where I talk through my training load, look back at past weeks and months, and plan what comes next. Because it has my history, it's like talking to someone who's been watching every ride. Once I start building volume, I plan to log how hard each session felt too, so the chat can weigh how tired I actually feel against what the numbers say.
 
 The most eye-opening part was asking it to tell me what kind of rider I am. I've always struggled with that. I never thought of myself as a climber or a sprinter. So I had it dig through years of my Garmin data.
 
