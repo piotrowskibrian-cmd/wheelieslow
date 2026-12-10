@@ -53,3 +53,5 @@ That's a diesel: someone who picks a number and holds it all day. It explains a 
 ## What it isn't
 
 It's not a coach, and it's definitely not a doctor. It's a second set of eyes on the numbers. It can spot a pattern I'd miss, but it doesn't know how my knee feels or how my week at work went. I still make the call. I've read a lot about training and worked with two different coaches over about five years, so I'm not starting from scratch. The difference is that now I'm making it with better information.
+
+If you have questions or want to know how I built it, [email me](mailto:{{ site.contact_email }}).
