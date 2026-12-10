@@ -38,6 +38,18 @@ Second, it called me out on my ramp. Five of the last eight weeks jumped more th
 
 {% include photo.html src="/assets/img/posts/training-ramp-chart.png" alt="Chart of Brian's weekly riding hours by bike type through 2026, with warning markers on weeks that jumped too fast and a dashed target line ramping toward 12 to 14 hours a week by spring 2027" caption="My weekly riding hours. The triangles mark weeks that jumped more than 10%; the dashed line is the plan toward UNBOUND." %}
 
+## How I actually use it
+
+The biggest difference is how easy it is to compare. Everything sits on one page, so I can line up this week against the last four, this fall against last fall, or one season against another without clicking through a dozen screens.
+
+I also keep a pinned chat with Claude just for training. That's where I talk through my training load, look back at past weeks and months, and plan what comes next. Because it has my history, it's like talking to someone who's been watching every ride.
+
+The most eye-opening part was asking it to tell me what kind of rider I am. I've always struggled with that. I never thought of myself as a climber or a sprinter. So I had it dig through years of my Garmin data.
+
+The answer surprised me. My power barely changes with the terrain. I put out about the same number on hard climbing rides as on flat ones. And on my longest rides, including a 7¾-hour, 135-mile day in 2022, I held almost the same power for the whole ride as I did in my best 20 minutes of it. Most riders fade a lot more than that.
+
+That's a diesel: someone who picks a number and holds it all day. It explains a lot about my years racing cyclocross, which rewards repeated hard surges more than steady power. It's also exactly what long gravel and mountain bike races like UNBOUND and Leadville reward.
+
 ## What it isn't
 
 It's not a coach, and it's definitely not a doctor. It's a second set of eyes on the numbers. It can spot a pattern I'd miss, but it doesn't know how my knee feels or how my week at work went. I still make the call. I've read a lot about training and worked with two different coaches over about five years, so I'm not starting from scratch. The difference is that now I'm making it with better information.
