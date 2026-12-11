@@ -1,0 +1,6 @@
+{%- comment -%}
+Affiliate disclosure. Put it at the top of any post with affiliate links, before the first link:
+  {% include affiliate.html %}
+For Amazon links, use: {% include affiliate.html amazon=true %}
+{%- endcomment -%}
+<p class="affiliate-note">Some links in this post are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you.{% if include.amazon %} As an Amazon Associate I earn from qualifying purchases.{% endif %} I only link to gear I actually use.</p>
