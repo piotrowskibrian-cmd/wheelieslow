@@ -5,11 +5,15 @@ name: Publish scheduled posts
 #   - every morning, about 6:07 AM Central (7:07 AM in summer)
 #   - Sunday evenings, about 7:07 PM Central (8:07 PM in summer), the regular
 #     slot for weekly posts. Times are UTC; Sunday evening in Chicago is
-#     Monday morning in UTC.
+#     Monday morning in UTC. GitHub can delay or skip scheduled runs when it's
+#     busy, so there are backup runs at about 6:17, 8:17 and 9:17 PM Central.
 on:
   schedule:
     - cron: "7 12 * * *"
     - cron: "7 1 * * 1"
+    - cron: "17 0 * * 1"
+    - cron: "17 2 * * 1"
+    - cron: "17 3 * * 1"
   workflow_dispatch:
   push:
     branches: [main]
