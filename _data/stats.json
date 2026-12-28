@@ -3,12 +3,12 @@
   "miles_ridden": 1630,
   "rides": 82,
   "gym_days": 127,
-  "ski_days": 2,
+  "ski_days": 3,
   "climbing_days": 66,
   "other_sessions": 13,
   "latest": {
-    "label": "Indoor ride",
-    "date": "2026-12-26"
+    "label": "Ski day",
+    "date": "2026-12-27"
   },
-  "updated": "2026-12-26"
+  "updated": "2026-12-28"
 }
