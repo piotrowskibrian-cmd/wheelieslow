@@ -1,14 +1,11 @@
 {
-  "year": 2026,
-  "miles_ridden": 1630,
-  "rides": 82,
-  "gym_days": 127,
-  "ski_days": 7,
-  "climbing_days": 66,
-  "other_sessions": 13,
-  "latest": {
-    "label": "Ski day",
-    "date": "2026-12-31"
-  },
-  "updated": "2026-12-31"
+  "year": 2027,
+  "miles_ridden": 0,
+  "rides": 0,
+  "gym_days": 0,
+  "ski_days": 0,
+  "climbing_days": 0,
+  "other_sessions": 0,
+  "latest": null,
+  "updated": "2027-01-01"
 }
